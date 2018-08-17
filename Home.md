@@ -41,7 +41,7 @@ Our investments including our retirement are always inside some blackbox of 401k
 
 
 # Included components
-* [Real-Time Payment](https://console.bluemix.net/catalog/services/investment-portfolio/)
+* [Investment Portfolio](https://console.bluemix.net/catalog/services/investment-portfolio/)
 
 # Featured technologies
 * [Python](https://www.python.org/)
