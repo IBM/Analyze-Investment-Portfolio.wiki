@@ -51,6 +51,16 @@ Our investments including our retirement are always inside some blackbox of 401k
 
 # Blog(s)
 
+Do you know what’s in your portfolio?
+
+Let’s say I made an investment in Company XYZ by buying their shares directly through my brokerage. I also have a set of investments in my retirement account which are primarily mutual funds, some of which count Company XYZ amongst their holdings. How much Company XYZ am I actually exposed to? 
+
+Not everyone is an institutional portfolio manager who can list their holdings off the top of their head. For those of us just passively investing for retirement, saving for our children’s education, or accruing funds for a rainy day, does that mean we’re any less entitled to a full understanding where our investments are being allocated?
+
+This Code Pattern provides users with the ability to analyze their investment portfolios. Selecting Portfolios stored in the Investment Portfolio API, IBM’s Portfolio Management Service, users can leverage a set of reports that articulate the true holdings and concentrations of an investment portfolio by “looking-through” the funds, structured products, and ETFs held in the portfolio. This allows users to determine the true concentrations to asset classes, geographies, and industry sectors, as well as actual exposures to individual companies. 
+This analysis can also be performed on more modern investing themes such as investigating the “sin” investment exposure (e.g. companies dealing primarily in alcohol, fossil fuels, gambling, tobacco, military), or environmental, social, and governance scoring of a portfolio when attempting to perform socially responsible investing. Users might be surprised at what they find. With this analysis in hand, users can be empowered to make better, more-informed decisions on how to allocate their funds and invest in companies. 
+
+Check it out today!
 
 
 # Related Links
