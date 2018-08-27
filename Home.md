@@ -29,7 +29,7 @@ Our investments including our retirement are mostly inside some blackbox of 401k
 
 
 # Overview
-This code pattern presents methods and visualizations to analyze investment portfolios. It shows how to capture a users' true holdings as part of funds, structured products, and ETFs held in the portfolio.  This data is then presented through a web interface to display the composition of a portfolio by asset classes, geographies, and industry sectors, in addition to the individual companies part of the portfolio.  The web interface also includes visualizations for “sin” investment exposure and environmental, social, and governance scoring of a portfolio when attempting to perform socially responsible investing.
+This code pattern presents methods and visualizations to analyze investment portfolios. It shows how to capture a users' true holdings including holdings part of funds, structured products, and ETFs held in the portfolio.  This data is then presented through a web interface to display the composition of a portfolio by asset classes, geographies, and industry sectors, in addition to the individual companies part of the portfolio.  The web interface also includes visualizations for “sin” investment exposure and environmental, social, and governance scoring of a portfolio when attempting to perform socially responsible investing.
 
 When the reader has completed this pattern, they will understand how to:
 
