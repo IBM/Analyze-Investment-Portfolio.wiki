@@ -25,7 +25,7 @@ Our investments including our retirement are mostly inside some blackbox of 401k
 *
 
 # Try the App
-*
+* http://analyze-investment-portfolio.mybluemix.net/
 
 
 # Overview
